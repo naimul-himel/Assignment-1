@@ -44,7 +44,7 @@
   font-weight: 600;
 }
 .hero-content{
-  background-image: url(/assets/hero-bg.png);
+  background-image: url(./assets/hero-bg.png);
   background-size: cover;
   height: 674px;
   width: 1600px;
