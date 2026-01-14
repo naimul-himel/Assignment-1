@@ -1,0 +1,249 @@
+
+.open-sans- {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+.logo-navbar {
+  margin: 0px auto;
+  width: 1100px;
+  height: 92px;
+  padding: 16px 0px 16px 120px;
+}
+.nav-bar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+
+}
+
+.Menu{
+  max-width: 365px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #0000000;
+  line-height: 152%;
+  list-style: none;
+  display: flex;
+  gap: 32px;
+}
+
+.btn-navbar{
+  max-width: 164px;
+  background-color: #30B868;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 16px;
+  gap: 10px;
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 600;
+}
+.hero-content{
+  background-image: url(/assets/hero-bg.png);
+  background-size: cover;
+  height: 674px;
+  width: 1600px;
+  margin: 0px auto;
+}
+.hero-text{
+  width: 71%;
+  height: 379px;
+  padding: 115px 120px 180px 120px;
+  text-align: center;
+}
+.hero-text .p1{
+ width: 229px;
+ height: 35px;
+ font-size: 16px;
+ padding: 5px 5px 5px 5px; 
+ margin: 0px auto auto auto;
+ font-size: 16px;
+ font-weight: 500px;
+ color: #469165;
+ border-radius: 1000px;
+ background-color: #FFFFFF;
+
+}
+.hero-text h1{
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 84px;
+  color: #FFFFFF;
+}
+.hero-text h1 .Highlight{
+  color: #30B868;
+}
+.hero-text p{
+  font-size: 18px;
+  font-weight: 400;
+  color: #FFFFFF;
+}
+.hero-button-1{
+  display: flex;
+  align-items: center;
+ padding: 16px 24px;
+  border-radius: 5px;
+  gap: 10px;
+  color: #FFFFFF;
+  background-color: #469165;
+  
+}
+
+.hero-button-2{
+   display: flex;
+  align-items: center;
+ padding: 16px 24px;
+  height: 52px;
+  color: #FFFFFF;
+  background-color: transparent;
+  font-weight: 600px;
+  
+}
+.text-content{
+  width: 600px;
+  height: 200px;
+  margin: 0px auto;
+  text-align: center;
+}
+.card-content{
+  display: flex;
+  justify-content: center;
+  align-content: space-between;
+  width: 1360px;
+  height: 300px;
+  margin: 0px auto;
+
+}
+.card{
+  align-content: center;
+  text-align: center;
+  border-radius: 8px;
+  padding: 5px;
+  margin: 0px solid #a01919;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+
+.card img{
+  background-color: #F95555;
+  width: 32px;
+  height: 32px;
+  padding: 8px 8px 8px 8px;
+  border-radius: 100px;
+  margin: auto; 
+}
+
+#solution-part {
+  display: flex;
+  justify-content: center;
+  width: 1360px;
+  height: 600px;
+  margin: 0px auto;
+
+}
+.hero-buttons{
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  
+  
+}
+.solution-text{
+  width: 700px;
+  height: 396px;
+  margin: 102px 0px 102px 60px;
+}
+
+.solution-text p{
+  font-size: 16px;
+  color: #469165;
+  font-weight: 500px;
+}
+.solution-text .solution-text-p{
+  font-weight: 400;
+  font-size: 16px;
+  color: #627382;
+}
+.solution-text .solution-text-content{
+  font-weight: 500px;
+  font-size: 16px;
+  line-height: 20px;
+  color:#001931;
+}
+.solution-text h1{
+  font-weight: 700px;
+  font-size: 48px;
+  color: #001931;
+  margin: 16px 0px ;
+}
+
+.clearity-content{
+  width: 1280px;
+  height: 384px;
+  background-color: #F7F6F2;
+  margin: 0px auto;
+}
+
+.clearity-content .clearity-text{
+  font-weight: 700px;
+  font-size: 40px;
+  color: #001931;
+  width: 1280px;
+  height: 112px;
+  text-align: center;
+  padding: 64px 0px 16px 0px;
+}
+
+
+.clearity-content .clearity-p{
+  font-weight: 400px;
+  font-size: 16px;
+  color: #627382;
+  text-align: center;
+}
+
+.clearity-content .clearity-btn{
+  width: 194px;
+  height: 52px;
+  padding: 12px 16px 12px 16px;
+  background-color: #469165;
+  color: #FFFFFF;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  margin: 0px auto;
+}
+#footer{
+  width: 1360px;
+  height: 348px;
+  margin: 0px auto;
+  background-color: #001931;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+#footer .footer-logo{
+  margin: 120px auto 120px 168px;
+}
+#footer .footer-content{
+  margin: 120px auto 164px auto;
+ 
+  padding-right: 100px;
+  gap: 80px;
+  margin: 120px 0px 120px 0px;
+}
+#footer .footer-p{
+  margin: 120px;
+  font-size: 14px;
+  color: #FFFFFF;
+
+}
+
